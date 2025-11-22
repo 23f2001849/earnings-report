@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>Quarterly Earnings Report</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@4.6.0/dist/reveal.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@4.6.0/dist/theme/white.css" id="theme">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/monokai.min.css">
+</head>
+<body>
+
+<div class="reveal">
+    <div class="slides">
+
+        <section>
+            <h1>Q3 Financial Report</h1>
+            <h3>Interactive Analysis</h3>
+            <p>
+                <small>Presented by Technical Consultant</small><br>
+                <small>Email: <a href="mailto:23f2001849@ds.study.iitm.ac.in">23f2001849@ds.study.iitm.ac.in</a></small>
+            </p>
+            <aside class="notes">
+                Good morning everyone. Today we will review the Q3 earnings.
+                Don't forget to mention the email for follow-up questions.
+            </aside>
+        </section>
+
+        <section data-markdown>
+            <textarea data-template>
+                ## Executive Summary
+                
+                This slide is written entirely in **Markdown**.
+                
+                - Revenue increased by 15%
+                - New market acquisition in APAC
+                - *OpEx* reduction strategies initialized
+            </textarea>
+        </section>
+
+        <section>
+            <h2>Growth Drivers</h2>
+            <p>Key factors influencing our performance:</p>
+            <ul>
+                <li class="fragment">Cloud Infrastructure Modernization</li>
+                <li class="fragment">AI-Driven Fraud Detection</li>
+                <li class="fragment">Automated Trading Algorithms</li>
+            </ul>
+            <aside class="notes">Click 'Next' to reveal each point one by one.</aside>
+        </section>
+
+        <section>
+            <h2>Algorithmic Projection</h2>
+            <p>Python implementation of our forecasting model:</p>
+            <pre><code class="language-python" data-trim data-noescape>
+def calculate_growth(current, previous):
+    """
+    Calculates YoY Growth Rate
+    """
+    if previous == 0:
+        return 0.0
+    
+    growth = ((current - previous) / previous) * 100
+    return round(growth, 2)
+            </code></pre>
+        </section>
+
+        <section>
+            <h2>Financial Formulas</h2>
+            <p>We utilize the Compound Annual Growth Rate (CAGR) formula:</p>
+            
+            \[ 
+            CAGR = \left( \frac{EV}{BV} \right)^{\frac{1}{n}} - 1 
+            \]
+
+            <p style="font-size: 0.6em; margin-top: 20px;">
+                Where \( EV \) is Ending Value, \( BV \) is Beginning Value, and \( n \) is years.
+            </p>
+        </section>
+
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/reveal.js@4.6.0/dist/reveal.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/reveal.js@4.6.0/plugin/markdown/markdown.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/reveal.js@4.6.0/plugin/highlight/highlight.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/reveal.js@4.6.0/plugin/math/math.js"></script>
+
+<script>
+    // Initialize Reveal.js with plugins
+    Reveal.initialize({
+        controls: true,
+        progress: true,
+        center: true,
+        hash: true,
+        plugins: [ RevealMarkdown, RevealHighlight, RevealMath.KaTeX ]
+    });
+</script>
+
+</body>
+</html>
